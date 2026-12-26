@@ -1,0 +1,38 @@
+export const memberData = [
+  {
+    id: 1,
+    name: "Rahul Sharma",
+    email: "rahul@company.com",
+    role: "Admin",
+    department: "Administration",
+    status: "Active",
+    joinedAt: "2026-01-12",
+  },
+  {
+    id: 2,
+    name: "Priya Singh",
+    email: "priya@company.com",
+    role: "Manager",
+    department: "Human Resources",
+    status: "Active",
+    joinedAt: "2026-02-05",
+  },
+  {
+    id: 3,
+    name: "Amit Kumar",
+    email: "amit@company.com",
+    role: "Staff",
+    department: "IT",
+    status: "Active",
+    joinedAt: "2026-03-18",
+  },
+  {
+    id: 4,
+    name: "Neha Verma",
+    email: "neha@company.com",
+    role: "Viewer",
+    department: "Finance",
+    status: "Inactive",
+    joinedAt: "2026-04-10",
+  },
+];
